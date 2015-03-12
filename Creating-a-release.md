@@ -1,6 +1,6 @@
 * Log in to SF.Net, create a new release directory, e.g. "2.0.1"
 * Execute release packaging script:
-´´´
+```
 # Check out GITHUB code
 cd git/2.0/Serendipity
 git pull
@@ -42,16 +42,15 @@ scp serendipity/docs/NEWS garvinhicking@frs.sourceforge.net:/home/frs/project/p/
 scp serendipity/docs/NEWS garvinhicking@frs.sourceforge.net:/home/frs/project/p/ph/php-blog/serendipity/README
 scp serendipity/docs/NEWS garvinhicking@frs.sourceforge.net:/home/frs/project/p/ph/php-blog/README
 scp serendipity-2.0.1* garvinhicking@frs.sourceforge.net:/home/frs/project/p/ph/php-blog/serendipity/2.0.1/
-
 # Create MD5 Checksums [use for copy & paste]
 php s9ymd5.php 2.0.1
-´´´
+```
 * Change docs/RELEASE file in master and 2.0 branch to point to new release, commit.
 * Create a github tag for the release:
-´´´
+```
 git tag 2.0.1
 git push origin --tags
-´´´
+```
 * Upload created release file to github.com
 * Write a blog.s9y.org release announcement, make sidebar point to latest release
 * Write a board.s9y.org release announcement, point to blog posting
