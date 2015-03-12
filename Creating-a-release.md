@@ -1,3 +1,5 @@
+* edit serendipity_config.inc.php and adjust $serendipity['version’]
+* Update docs/NEWS and add release date
 * Log in to SF.Net, create a new release directory, e.g. "2.0.1"
 * Execute release packaging script:
 ```
