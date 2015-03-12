@@ -47,6 +47,7 @@ scp serendipity-2.0.1* garvinhicking@frs.sourceforge.net:/home/frs/project/p/ph/
 # Create MD5 Checksums [use for copy & paste]
 php s9ymd5.php 2.0.1
 ```
+* Login to SF.Net again, make the new release the default
 * Change docs/RELEASE file in master and 2.0 branch to point to new release, commit.
 * Create a github tag for the release:
 ```
