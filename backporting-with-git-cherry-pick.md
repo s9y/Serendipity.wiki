@@ -6,7 +6,7 @@ $ git checkout 1.6
   * as it complains about branch name being a number, I think)
 $ git pull
 $ git cherry-pick &lt; masters commit number >
-$ git push
+$ git push -u origin 1.6
 $ git checkout master
 </pre>
 
