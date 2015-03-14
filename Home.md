@@ -1,1 +1,11 @@
-Welcome to the Serendipity wiki!
+The [Serendipity](http://s9y.org) GitHub wiki is work in progress. Currently, it is only a loose collection of notes, but we intend to turn this into a fully-fledged “How to contribute to s9y” documentation.
+
+We encourage and appreciate any contribution to s9y development including bug reports or feature request. Please note that we prefer feature requests in [our forums](http://board.s9y.org) since they usually require a bit of discussion before being implemented.
+
+## Reporting bugs
+
+Bugs can be reported in our [GitHub issues](https://github.com/s9y/Serendipity/issues), but please note our preference for reporting [security issues](http://s9y.org/99.html). To keep the issue tracker concise and readable, please open a seperate issue for each bug.
+
+## Contributing
+
+We do of course appreciate and welcome pull requests and try to review them quickly. If you are interested in contributing more regularly, please drop by in the forums or get in touch with our lead developer, [@garvinhicking](https://github.com/garvinhicking).
