@@ -30,6 +30,7 @@ mv templates/default templates_stripped/
 mv templates/carl_contest templates_stripped/
 mv templates/bulletproof templates_stripped/
 mv templates/2k11 templates_stripped/
+mv templates/jquery.js templates_stripped/
 rm -rf templates
 mv templates_stripped templates
 rm -rf deployment
