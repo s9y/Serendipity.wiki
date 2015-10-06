@@ -1,4 +1,4 @@
-The [Serendipity](http://s9y.org) GitHub wiki is work in progress. Currently, it is only a loose collection of notes, but we intend to turn this into a fully-fledged “How to contribute to s9y” documentation.
+The [Serendipity](http://s9y.org) GitHub wiki is *very* work in progress. Currently, it is only a loose collection of notes, but we intend to turn this into a fully-fledged “How to contribute to s9y” documentation.
 
 We encourage and appreciate any contribution to s9y development including bug reports or feature request. Please note that we prefer feature requests in [our forums](http://board.s9y.org) since they usually require a bit of discussion before being implemented.
 
