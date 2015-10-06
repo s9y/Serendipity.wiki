@@ -3,6 +3,7 @@
 ## General hints
 
 * Please use [Fontello](http://fontello.com)
+* Please stick to the FontAwesome iconset, do **not** mix it with other iconsets.
 * **Always** start by importing the current iconfont selection (see first step below).
 * If you need to remove icons from the selection, make sure to replace them – with different or new icons – in the backend templates.
 * Please **only** add icons you definitely need in the backend, no “I might need this or that some day”. It's a performance issue.
