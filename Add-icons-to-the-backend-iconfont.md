@@ -1,3 +1,5 @@
+**Note:** If you don't feel comfortable adding or removing icons yourself, please contact [@yellowled](https://github.com/yellowled) *before* making changes.
+
 ## General hints
 
 * Please use [Fontello](http://fontello.com)
