@@ -5,7 +5,7 @@ $ git checkout 1.6
   * but this does not matter in this case, IMHO, 
   * as it complains about branch name being a number, I think)
 $ git pull
-$ git cherry-pick <masters commit number>
+$ git cherry-pick &lt;masters commit number&gt;
 $ git push -u origin 1.6
 $ git checkout master
 </pre>
