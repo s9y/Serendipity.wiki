@@ -1,16 +1,16 @@
-The easiest way to do a backport from `master` to branch to subbranch is:
+The easiest way to do a backport from `master` to a branch is:
 <pre>
 $ git checkout 1.6 
   * (you might get a "warning: refname '1.6' is ambiguous", 
   * but this does not matter in this case, IMHO, 
   * as it complains about branch name being a number, I think)
 $ git pull
-$ git cherry-pick &lt; masters commit number >
+$ git cherry-pick <masters commit number>
 $ git push -u origin 1.6
 $ git checkout master
 </pre>
 
-The backport commit should be very clean, so nothing else is written to the subbranch, like comitted fixes and additional NEWS notes in one single commit.
+The backport commit should be very clean, so nothing else is written to the branch, like comitted fixes and additional NEWS notes in one single commit.
 
 ***
 
