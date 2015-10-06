@@ -1,4 +1,4 @@
-The easiest way to do a backport from master branch to subbranch is:
+The easiest way to do a backport from `master` to branch to subbranch is:
 <pre>
 $ git checkout 1.6 
   * (you might get a "warning: refname '1.6' is ambiguous", 
