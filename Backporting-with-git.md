@@ -14,8 +14,8 @@ The backport commit should be very clean, so nothing else is written to the bran
 
 ***
 
-### **Please note:**
-If using _$ git checkout origin/branchname_, you get into the 'detached HEAD' state mode, which needs you to merge with a temporary branch.
+## **Please note:**
+If using `$ git checkout origin/branchname`, you get into the 'detached HEAD' state mode, which needs you to merge with a temporary branch.
 
 HOW TO GET OUT of 'detached HEAD' state mode:
 <pre>
