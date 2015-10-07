@@ -61,3 +61,4 @@ git push origin --tags
 * Update blog.s9y.org to latest version
 * Write a blog.s9y.org release announcement, make sidebar point to latest release
 * Write a board.s9y.org release announcement, point to blog posting
+* Let www.s9y.org/latest point to the ZIP file of the most recent stable release (.htaccess redirect)
