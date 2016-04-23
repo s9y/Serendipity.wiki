@@ -58,6 +58,7 @@ git push origin --tags
 * Upload created release file to github.com
 * Increment version number to 2.0.2 in serendipity_config.inc.php
 * Edit www.s9y.org download section, add MD5 checksums, update latest release recommendation
+* Edit s9y.github.io repository files: _includes/showcase.html (button) and downloads.md.
 * Update blog.s9y.org to latest version
 * Write a blog.s9y.org release announcement, make sidebar point to latest release
 * Write a board.s9y.org release announcement, point to blog posting
