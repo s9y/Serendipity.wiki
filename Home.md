@@ -9,3 +9,5 @@ Bugs can be reported in our [GitHub issues](https://github.com/s9y/Serendipity/i
 ## Contributing
 
 We do of course appreciate and welcome pull requests and try to review them quickly. If you are interested in contributing more regularly, please drop by in the forums or get in touch with our lead developer, [@garvinhicking](https://github.com/garvinhicking).
+
+New to s9y development, want to know where and how to get started? We have a [list of issues](https://github.com/s9y/Serendipity/issues?q=is%3Aopen+is%3Aissue+label%3A%22easy+fix%22) that should be easy to fix for new contributors.
