@@ -1,9 +1,9 @@
 # Event-Plugins
 
 Legende: 
-(!!) - Sollte unbedingt funktionieren
-(!) - Wäre nett wenn funktioniert
-(-) - Behalten wenn es funktioniert, entfernen wenn es nicht mehr geht, weil Aufwand nicht lohnt.
+* (!!) - Sollte unbedingt funktionieren
+* (!) - Wäre nett wenn funktioniert
+* (-) - Behalten wenn es funktioniert, entfernen wenn es nicht mehr geht, weil Aufwand nicht lohnt.
 
 ## Testen
 
