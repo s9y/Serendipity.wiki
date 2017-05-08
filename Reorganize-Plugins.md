@@ -1,11 +1,12 @@
-# Event-Plugins
+# Event plugins
 
-Legende: 
-* (!!) - Sollte unbedingt funktionieren
-* (!) - Wäre nett wenn funktioniert
-* (-) - Behalten wenn es funktioniert, entfernen wenn es nicht mehr geht, weil Aufwand nicht lohnt.
+Legend: 
+* (!!) – Should work by all means
+* (!) – Would be nice if it worked
+* (-) – Keep if it works, otherwise deprecate because it's not worth the effort
+* (x) – Has been deprecated (i.e. moved to the `alpha` directory)
 
-## Testen
+## Test
 
 * (!!) Amazon Media Button (serendipity_event_amazonchooser)
 * (-) Coppermine Selector (serendipity_event_cpgselector)
@@ -58,7 +59,7 @@ Legende:
 * (!!) OpenID Authentication (serendipity_event_openid)
 * (-) e-Mail Entry (serendipity_event_mailentry)
 
-## Überarbeiten
+## Revise
 
 * Announce entries (serendipity_event_weblogping): remove non-working services
 * LJ/MySpace/Serendipity Update Plugin (serendipity_event_ljupdate): remove dead services
@@ -75,28 +76,28 @@ Legende:
 
 ## Deprecate
 
-* Markup: Wordwrap long text (serendipity_event_wordwrap)
-* UTF-8 aware sorting (serendipity_event_sort)
-* HTML Validator (serendipity_event_htmlvalidator)
-* Uses FCKeditor as WYSIWYG editor (serendipity_event_fckeditor)
-* Uses TinyMCE as WYSIWYG editor (serendipity_event_tinymce)
-* Uses XINHA as WYSIWYG editor (serendipity_event_xinha)
-* Simple Cached/Pregenerated Pages (serendipity_event_cachesimple)
-* Advanced configuration types (serendipity_event_advtypes)
-* Layout-Plugin: Link-Markup (serendipity_event_layout_linkmarkup)
-* Layout-Plugin: Quote-Markup (serendipity_event_layout_quotemarkup)
-* Delete Link (serendipity_event_deletelink)
-* Feedburner FeedFlare (serendipity_event_feedflare)
-* Babelfish (serendipity_event_babelfish)
-* Link SnapShots using snap.com (serendipity_event_snapshotlinks)
-* Music of the Moment (serendipity_event_motm)
-* Y!Q Related Search (serendipity_event_yq)
-* Picasa (serendipity_event_picasa)
-* PHPOpenTracker (serendipity_event_phpopentracker)
+* (x) Markup: Wordwrap long text (serendipity_event_wordwrap)
+* (x) UTF-8 aware sorting (serendipity_event_sort)
+* (x) HTML Validator (serendipity_event_htmlvalidator)
+* (x) Uses FCKeditor as WYSIWYG editor (serendipity_event_fckeditor)
+* (x) Uses TinyMCE as WYSIWYG editor (serendipity_event_tinymce)
+* (x) Uses XINHA as WYSIWYG editor (serendipity_event_xinha)
+* (x) Simple Cached/Pregenerated Pages (serendipity_event_cachesimple)
+* (x) Advanced configuration types (serendipity_event_advtypes)
+* (x) Layout-Plugin: Link-Markup (serendipity_event_layout_linkmarkup)
+* (x) Layout-Plugin: Quote-Markup (serendipity_event_layout_quotemarkup)
+* (x) Delete Link (serendipity_event_deletelink)
+* (x) Feedburner FeedFlare (serendipity_event_feedflare)
+* (x) Babelfish (serendipity_event_babelfish)
+* (x) Link SnapShots using snap.com (serendipity_event_snapshotlinks)
+* (x) Music of the Moment (serendipity_event_motm)
+* (x) Y!Q Related Search (serendipity_event_yq)
+* (x) Picasa (serendipity_event_picasa)
+* (x) PHPOpenTracker (serendipity_event_phpopentracker)
 
-# Sidebar-Plugins
+# Sidebar plugins
 
-## Testen
+## Test
 
 * A del.icio.us plug-in (serendipity_plugin_delicious)
 * (!) Amazon Recommendations (serendipity_plugin_amazon)
@@ -129,7 +130,7 @@ Legende:
 * (-) Average Rating (serendipity_plugin_communityrating)
 * (!) Polls (serendipity_plugin_pollbox)
 
-## Überarbeiten
+## Revise
 
 * Social Bookmarks Plugin (serendipity_plugin_socialbookmarks): remove dead services
 * Unified Sidebar Image Display (serendipity_plugin_imagesidebar): remove dead services
@@ -138,9 +139,9 @@ Legende:
 
 ## Deprecate
 
-* Audioscrobbler (serendipity_plugin_audioscrobbler)
-* Frappr (Friend Mapper) (serendipity_plugin_frappr)
-* Hitmaps (serendipity_plugin_hitmaps)
-* Zooomr Plugin (serendipity_plugin_zooomr)
-* SmileTag shoutbox (serendipity_plugin_smiletag) [WTF]
-* IPv6 Check (serendipity_plugin_ipv6)
+* (x) Audioscrobbler (serendipity_plugin_audioscrobbler)
+* (x) Frappr (Friend Mapper) (serendipity_plugin_frappr)
+* (x) Hitmaps (serendipity_plugin_hitmaps)
+* (x) Zooomr Plugin (serendipity_plugin_zooomr)
+* (x) SmileTag shoutbox (serendipity_plugin_smiletag) [WTF]
+* (x) IPv6 Check (serendipity_plugin_ipv6)
