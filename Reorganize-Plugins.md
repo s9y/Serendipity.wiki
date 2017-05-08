@@ -52,7 +52,7 @@
 * (!!) Google Analytics (serendipity_event_google_analytics)
 * (!) Polls (serendipity_event_pollbox)
 * (!!) Show read/unread state of entries for visitors (serendipity_event_markread) [Can be replaced with a CSS solution, if better?]
-* (-) Community Rating (serendipity_event_communityrating)
+* (x)(-) Community Rating (serendipity_event_communityrating)
 * (!!) CKEditor Plus (serendipity_event_ckeditor)
 * (!) Category Assignment (serendipity_event_assigncategories)
 * (!!) Proxy Real-IP (serendipity_event_proxy_realip)
@@ -102,15 +102,15 @@
 
 * A del.icio.us plug-in (serendipity_plugin_delicious)
 * (!) Amazon Recommendations (serendipity_plugin_amazon)
-* (-) Feedburner Sidebar (serendipity_plugin_feedburnersidebar)
+* (x)(-) Feedburner Sidebar (serendipity_plugin_feedburnersidebar)
 * (!!) Flickr badge (serendipity_plugin_flickrbadge)
 * (!) Gadu-Gadu IM status description (serendipity_plugin_ggopis)
-* (-) Google PageRank (serendipity_plugin_pagerank)
+* (x)(-) Google PageRank (serendipity_plugin_pagerank)
 * (!!) Google Quicksearch (serendipity_plugin_google_quicksearch)
 * (!!) Last Search (Google, Yahoo, Bing, Scroogle) (serendipity_plugin_google_last_query)
-* (-) On »Heavy Rotation« (serendipity_plugin_heavyrotation)
+* (x)(-) On »Heavy Rotation« (serendipity_plugin_heavyrotation)
 * (!) Random Quotes (serendipity_plugin_randomquotes)
-* (-) Shoutcast (serendipity_plugin_shoutcast)
+* (x)(-) Shoutcast (serendipity_plugin_shoutcast)
 * (!) Wikipedia Finder (serendipity_plugin_wikipedia_finder)
 * (!) flickr Photostream (serendipity_plugin_flickr)
 * (!!) Authors login (serendipity_plugin_loginform)
@@ -128,7 +128,7 @@
 * (-) Coppermine Thumbnails (serendipity_plugin_coppermine)
 * (-) Gallery Random Photo Block (serendipity_plugin_gallery_menalto_random)
 * (!) Photoblog Entries (serendipity_plugin_photoblog)
-* (-) Average Rating (serendipity_plugin_communityrating)
+* (x)(-) Average Rating (serendipity_plugin_communityrating)
 * (!) Polls (serendipity_plugin_pollbox)
 
 ## Revise
