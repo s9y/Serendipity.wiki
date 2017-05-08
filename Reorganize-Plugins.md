@@ -1,11 +1,11 @@
-# Event plugins
-
-## Legend
+**Legend**
 
 * (!!) – Should work by all means
 * (!) – Would be nice if it worked
 * (-) – Keep if it works, otherwise deprecate because it's not worth the effort
 * (x) – Has been deprecated (i.e. moved to the `alpha` directory)
+
+# Event plugins
 
 ## Test
 
