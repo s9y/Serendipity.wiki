@@ -4,7 +4,7 @@ We encourage and appreciate any contribution to s9y development including bug re
 
 ## Reporting bugs
 
-Bugs can be reported in our [GitHub issues](https://github.com/s9y/Serendipity/issues), but please note our preference for reporting [security issues](http://s9y.org/99.html). To keep the issue tracker concise and readable, please open a seperate issue for each bug.
+Bugs can be reported in our [GitHub issues](https://github.com/s9y/Serendipity/issues), but please note our preference for reporting [security issues](https://docs.s9y.org/docs/contributing/#docs-security-reports-exploits). To keep the issue tracker concise and readable, please open a seperate issue for each bug.
 
 ## Contributing
 
