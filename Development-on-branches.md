@@ -25,7 +25,7 @@ Please **do** consider a feature branch if your work
 
 We keep feature branches for older releases, at least for the last minor release (currently **2.1**), so we can fix annoying bugs and security issues.
 
-No original work should be done on those branches unless it's targeted to that release only and should not appear in newer (fetaure) releases.
+No original work should be done on those branches unless it's targeted to that release only and should not appear in newer (feature) releases.
 
 Bugfixes will be backported from *master* as necessary by cherry-picking.
 
