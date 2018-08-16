@@ -1,6 +1,6 @@
 * Edit `serendipity_config.inc.php` to adjust `$serendipity['version’]`
 * Update `docs/NEWS` adding release date
-* (Deprecated, but for now) Log in to SF.Net, create a new release directory, e.g. "2.1.2"
+* (Deprecated, but for now) Log in to SF.Net, create a new release directory, e.g. "2.1.3"
 * Execute release packaging script:
 ```
 # Check out GITHUB code
@@ -13,7 +13,7 @@ mv release.tar ../../../
 cd ../../../
 rm -rf serendipity
 tar -xvf release.tar
-rm serendipity-2.1.2.tar.gz
+rm serendipity-2.1.3.tar.gz
 rm serendipity-2.1.2.zip
 cd serendipity/bundled-libs
 
@@ -43,6 +43,7 @@ git push origin --tags
 * Increment version number to 2.1.3-beta1 in serendipity_config.inc.php
 * Edit www.s9y.org download section, add MD5 checksums, update latest release recommendation
 * Edit s9y.github.io repository files: _includes/showcase.html (button) and downloads.md.
+* On www.s9y.org edit .htaccess to make the rewriterule latest point to the latest release.
 * Update blog.s9y.org to latest version
 * Write a blog.s9y.org release announcement, make sidebar point to latest release
 * Write a board.s9y.org release announcement, point to blog posting
