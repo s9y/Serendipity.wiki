@@ -40,7 +40,7 @@ tar --owner=nobody --group=nogroup -cjf "serendipity-$VERSION.tar.bz2" serendipi
 scp serendipity/docs/NEWS garvinhicking@frs.sourceforge.net:/home/frs/project/p/ph/php-blog/serendipity/$VERSION/README
 scp serendipity/docs/NEWS garvinhicking@frs.sourceforge.net:/home/frs/project/p/ph/php-blog/serendipity/README
 scp serendipity/docs/NEWS garvinhicking@frs.sourceforge.net:/home/frs/project/p/ph/php-blog/README
-scp serendipity-2.1.2* garvinhicking@frs.sourceforge.net:/home/frs/project/p/ph/php-blog/serendipity/$VERSION/
+scp serendipity-$VERSION* garvinhicking@frs.sourceforge.net:/home/frs/project/p/ph/php-blog/serendipity/$VERSION/
 * Login to SF.Net again, make the new release the default
 
 # Create MD5 Checksums [save and use it for copy & paste]
