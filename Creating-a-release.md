@@ -55,8 +55,9 @@ git tag $VERSION
 git push origin --tags
 ```
 * Create a Github release from the tag
+* Upload created release file `serendipity-$VERSION.zip` to Github and attach it to the release item
 * Add text and remember to put "(MD5: ...)" in the plain text body
-* Upload created release file `serendipity-$VERSION.zip` to Github
+* (Check the draft and) post the release
 
 ## Prepare repository for the next version
 * Increment version number to $VERSION+1 in serendipity_config.inc.php
