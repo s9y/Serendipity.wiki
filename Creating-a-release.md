@@ -4,7 +4,7 @@
 * Update `docs/NEWS` adding release date
 * Commit and push to Github.
 
-* (Deprecated, but for now) Log in to SF.Net, create a new release directory, e.g. "2.1.3"
+* (Deprecated, but for now) Log in to SF.Net, create a new release directory, e.g. "2.3.0"
 
 ## Cut the release
 
@@ -13,7 +13,7 @@
 ```
 # Check out GITHUB code
 # create and isolate release.tar
-# $BRANCH is "master" for alpha-beta-first releases, 2.1 or another feature branch for stable maintenance releases
+# $BRANCH is "master" for alpha-beta-first releases, 2.3 or another feature branch for stable maintenance releases
 cd git/$BRANCH/Serendipity
 git pull
 git archive --output release.tar --prefix serendipity/ $BRANCH
@@ -27,7 +27,7 @@ rm serendipity-*.tar.gz
 rm serendipity-*.zip
 
 # Execute s9y release script
-# $VERSION is the version number for the release, e.g. 2.2.1-alpha1 or 2.3
+# $VERSION is the version number for the release, e.g. 2.3.1-alpha1 or 2.4.0
 cd serendipity/bundled-libs
 ./create_release.sh serendipity-$VERSION.tar.gz serendipity nobody nogroup
 
@@ -48,7 +48,7 @@ md5sum serendipity-$VERSION.zip
 ```
 
 ## Prepare and put release on Github
-* Change docs/RELEASE file in master and 2.1 branch to point to new release, commit and push to Github.
+* Change docs/RELEASE file in master and 2.3 branch to point to new release, commit and push to Github.
 * Create a tag for the release and push it to Github:
 ```
 git tag $VERSION
