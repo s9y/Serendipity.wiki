@@ -41,7 +41,7 @@ scp serendipity/docs/NEWS garvinhicking@frs.sourceforge.net:/home/frs/project/p/
 scp serendipity/docs/NEWS garvinhicking@frs.sourceforge.net:/home/frs/project/p/ph/php-blog/serendipity/README
 scp serendipity/docs/NEWS garvinhicking@frs.sourceforge.net:/home/frs/project/p/ph/php-blog/README
 scp serendipity-$VERSION* garvinhicking@frs.sourceforge.net:/home/frs/project/p/ph/php-blog/serendipity/$VERSION/
-* Login to SF.Net again, make the new release the default
+# Login to SF.Net again, make the new release the default
 
 # Create MD5 Checksums [save and use it for copy & paste]
 md5sum serendipity-$VERSION.zip
