@@ -15,15 +15,15 @@ We try to adhere to a *semantic versioning scheme*, using version numbers in a *
 
 * *Major* releases (e.g. *3.0*) may introduce breaking changes (but we strive to offer an upgrade path anyway).
 
-* *Minor* releases (e.g. *2.2*) include new features (and bug fixes).
+* *Minor* releases (e.g. *2.4*) include new features (and bug fixes).
 
-* *Patch* releases (e.g. *2.1.1*) just fix bugs.
+* *Patch* releases (e.g. *2.3.1*) just fix bugs.
 
 ## Master branch
 
 All regular development is done on the *master* branch, or on feature branches forked form *master*.
 
-The *master* branch will become the next feature release, i.e. a minor release (currently **2.2**).
+The *master* branch will become the next feature release, i.e. a minor release (currently **2.4**).
 
 We try to keep the code on *master* in a working state so that a git checkout is installable and runnable, but there are no guarantees - sometimes work in progress will be merged to master.
 
@@ -34,7 +34,7 @@ Please **do** consider a feature branch if your work
 
 ## Older releases
 
-We keep feature branches for older releases, at least for the last minor release (currently **2.1**), so we can fix annoying bugs and security issues.
+We keep feature branches for older releases, at least for the last minor release (currently **2.3**), so we can fix annoying bugs and security issues.
 
 No original work should be done on those branches unless it's targeted to that release only and should not appear in newer (feature) releases.
 
@@ -73,12 +73,3 @@ Very few plugins are bundled in core **and** on *Spartacus*. Currently, these ar
 All work should be done on the *Spartacus* version, i.e. in the [s9y/additonal_plugins](/s9y/additional_plugins) repository, and backported (copied) to the version in core.
 
 Please **do** keep those versions in sync; please **do not** add changes to just one repository. Otherwise, those plugins will have different versions in core an don *Spartacus*, leading to a big mess.
-
-
-
-
-
-
-
-
-
