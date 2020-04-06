@@ -72,4 +72,4 @@ Very few plugins are bundled in core **and** on *Spartacus*. Currently, these ar
 
 All work should be done on the *Spartacus* version, i.e. in the [s9y/additonal_plugins](/s9y/additional_plugins) repository, and backported (copied) to the version in core.
 
-Please **do** keep those versions in sync; please **do not** add changes to just one repository. Otherwise, those plugins will have different versions in core an don *Spartacus*, leading to a big mess.
+Please **do** keep those versions in sync; please **do not** add changes to just one repository. Otherwise, those plugins will have different versions in core and on *Spartacus*, leading to a big mess.
