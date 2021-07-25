@@ -27,7 +27,7 @@ if ($x) {  # Error! x can be undefined
 }
 ```
 
-Initialize x with a default error instead. 
+Initialize x with a default value instead. 
 
 Note: This can be ignored for now if `serendipity['production'] == true`.
 
