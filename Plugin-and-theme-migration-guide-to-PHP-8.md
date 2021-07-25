@@ -112,7 +112,7 @@ Very often, smarty templates did something like this:
 
 And the PHP code calling this template only set `$error_message` if there was an error.
 
-As Smarty so far does nothing to prevent it, this will produce a warning with PHP 8. The compiled PHP code tries to access an undefined variable. Future Smarty released could fix this, but that did not happen yet, so you have to fix it on our side instead.
+As Smarty so far does nothing to prevent it, this will produce a warning with PHP 8. The compiled PHP code tries to access an undefined array key. Future Smarty released could fix this, but that did not happen yet, so you have to fix it on our side instead.
 
 Either:
 
