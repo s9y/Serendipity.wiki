@@ -46,7 +46,7 @@ We need for check for its existence instead:
 
 ```
 if (isset($serendipity['GET']['something']) && 
-    is_array($serendipity['GET']['something']) && 
+    is_array($serendipity['GET']) && 
     $serendipity['GET']['something'] == 'abc') {
    $x = true;
 } 
