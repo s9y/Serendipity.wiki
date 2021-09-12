@@ -1,5 +1,3 @@
-# DRAFT. 2.4-beta1 is not released yet, but references the code in the current (25.07.2021) github master
-
 Please follow this guide if you want to run Serendipity with PHP 8. 
 
 ## Context
