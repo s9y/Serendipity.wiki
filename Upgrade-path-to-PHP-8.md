@@ -8,7 +8,7 @@ Serendipity was incompatible with PHP 8 until Version **2.4-beta1**, by now rele
 
 ## Upgrade Preparation
 
-It is assumed that you currently run Serendipity 2.3.5 with PHP 7.3. If that's not the case, minimize issues with an upgrade to these serendipity and PHP versions first.
+It is assumed that you currently run Serendipity 2.3.5 with PHP 7.3 or 7.4. If that's not the case, minimize issues with an upgrade to these serendipity and PHP versions first.
 
 Also, make a backup. We all know that Serendipity upgrades in the past almost always worked without any issues. But this time the changes are significant and PHP 8 by itself introduces a new potential for errors.
 
@@ -18,7 +18,7 @@ If you run a forked theme, consider switching back to 2k11 for a while. Themes b
 
 **You are ready to upgrade Serendipity to 2.4.0.**
 
-Your blog should now work fine with Serendipity 2.4.0 on PHP 7.3.
+Your blog should now work fine with Serendipity 2.4.0 on PHP 7.
 
 If you have used it so far, disable the comments sidebar plugin (`serendipity_plugin_comments`). A bug with it slipped into the release of 2.4.0 and will trigger on PHP 8 (this will be fixes in 2.4.1 or later).
 
