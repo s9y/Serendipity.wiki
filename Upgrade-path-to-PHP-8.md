@@ -22,6 +22,6 @@ If you run a forked theme, consider switching back to 2k11 for a while. Themes b
 
 Your blog should now work fine with Serendipity 2.4.0 on PHP 7.
 
-If you have used it so far, disable the comments sidebar plugin (`serendipity_plugin_comments`). A bug with it slipped into the release of 2.4.0 and will trigger on PHP 8 (this will be fixes in 2.4.1 or later).
+If you have used it so far, disable the comments sidebar plugin (`serendipity_plugin_comments`). A bug with it slipped into the release of 2.4.0 and will trigger on PHP 8 (this was fixed with 2.5-beta1).
 
 Finally, you can set your server to PHP 8. Your Serendipity blog should continue to work. 
