@@ -2,9 +2,11 @@ Please follow this guide if you want to run Serendipity with PHP 8.
 
 ## Context
 
-Serendipity was incompatible with PHP 8 until Version **2.4-beta1**, by now released in stable form as **2.4.0**. Earlier versions will report many compatibility warnings and some fatal errors. This is made worse by even the current version of the used template engine Smarty being partly incompatible with PHP 8.
+Serendipity was incompatible with PHP 8 until Version **2.4-beta1**, by now released in stable form as **2.4.0**. Earlier versions will report many compatibility warnings and some fatal errors. This was made worse by the then-current version of the used template engine Smarty being partly incompatible with PHP 8.
 
-2.4-beta1 fixed all those warnings in the core code and core theme templates, and changed the prior buggy error reporting so that non-fatal errors in themes and plugins no longer stop the code execution. In parallel, all additional themes and many plugins were fixed to be compatible with PHP 8 when run with 2.4-beta1.
+2.4-beta1 fixed all those warnings in the core code and core theme templates, and changed the prior buggy error reporting so that non-fatal errors in themes and plugins no longer stop the code execution. In parallel, all additional themes and many plugins were fixed to be compatible with PHP 8.0 when run with 2.4-beta1.
+
+PHP 8.2 is again not fully compatible with 2.4. **2.5-beta1** or later is the version to use if you run PHP 8.2 or PHP 8.1 (but you should directly jump to PHP 8.2). 2.5-beta1 is also still compatible with PHP 7.4, so you can follow the upgrade hints below and jump from Serendipity 2.3.5 with PHP 7.4 to Serendipity 2.5-beta1 with PHP 8.2.
 
 ## Upgrade Preparation
 
